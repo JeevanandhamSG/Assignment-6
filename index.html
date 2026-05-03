@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="https://i1-c.pinimg.com/1200x/b6/ab/52/b6ab52333dd3effe49adf85e8179155a.jpg" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<title>Grade Calculator</title>
+</head>
+<body style="font-family: Saira Stencil;">
+    <div id="header" style="text-align: center;">
+    <h1>Grade Calculator</h1>
+    <label>Sub1:</label> <input type="number" id="sub1" placeholder="Tamil mark" required><br/>
+    <label>Sub2:<label> <input type="number" id="sub2" placeholder="English mark" required><br/>
+    <label>Sub3:</label> <input type="number" id="sub3" placeholder="Mathematics mark" required><br/>
+    <label>Sub4:</label> <input type="number" id="sub4" placeholder="Biology mark" required><br/>
+    <label>Sub5:</label> <input type="number" id="sub5" placeholder="Physics mark" required><br/>
+    <label>Sub6:</label> <input type="number" id="sub6" placeholder="Chemistry mark" required><br/>
+
+<div id="value">
+   <button onclick="calculateTotal()" id="btn1">Total</button>
+   <button onclick="calculateAverage()" id="btn2">Average</button>
+   <button onclick="calculateGrade()" id="btn3">Grade</button>
+   </div>
+
+        </div>
+
+        <script>
+
+            // 1) MARKS OBTAINED SECTION //
+                    function calculateTotal(){
+
+                var sub1=parseInt(document.getElementById("sub1").value);
+                var sub2=parseInt(document.getElementById("sub2").value);
+                var sub3=parseInt(document.getElementById("sub3").value);
+                var sub4=parseInt(document.getElementById("sub4").value);
+                var sub5=parseInt(document.getElementById("sub5").value);
+                var sub6=parseInt(document.getElementById("sub6").value);
+
+                let total= sub1+sub2+sub3+sub4+sub5+sub6;
+                    document.write("<h1>Result</h2>");
+                    document.write("Total"+total +"<br/>");
+                 }
+            
+                    // 2) Average Section // 
+                      function calculateAverage(){
+
+                var sub1=parseInt(document.getElementById("sub1").value);
+                var sub2=parseInt(document.getElementById("sub2").value);
+                var sub3=parseInt(document.getElementById("sub3").value);
+                var sub4=parseInt(document.getElementById("sub4").value);
+                var sub5=parseInt(document.getElementById("sub5").value);
+                var sub6=parseInt(document.getElementById("sub6").value);
+
+                let total= sub1+sub2+sub3+sub4+sub5+sub6;
+                let average=total/6;
+            
+                    document.write("<h1>Result</h2>");
+                    document.write("Average" + average + "<br/>");
+                }
+
+                  // 3) Grade Section // 
+                  function calculateGrade(){
+
+                var sub1=parseInt(document.getElementById("sub1").value);
+                var sub2=parseInt(document.getElementById("sub2").value);
+                var sub3=parseInt(document.getElementById("sub3").value);
+                var sub4=parseInt(document.getElementById("sub4").value);
+                var sub5=parseInt(document.getElementById("sub5").value);
+                var sub6=parseInt(document.getElementById("sub6").value);
+
+                let total= sub1+sub2+sub3+sub4+sub5+sub6;
+                  let average=total/6;
+                  let grade ;
+            
+                  if (average > 95 ){
+                    grade="A"
+                }
+                else if(average > 80){
+                    grade="B"
+                }
+                else if(average > 40){
+                    grade="C"
+                }
+                else if(average < 40){
+                    grade ="Fail"
+                   }
+                       
+                 document.write("<h1>Result</h2>");
+                    document.write("Grade"+ grade + "<br/>");
+                }
+
+
+        </script>
+   
+</body>
+</html>

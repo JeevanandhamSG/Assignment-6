@@ -1,0 +1,65 @@
+#header{
+    background-color: rgb(110, 6, 238);
+    color: #f1f6f6;
+    height: auto;
+    font-size: 20px;
+    margin: auto;
+    width: fit-content;
+    padding-left: 40px;
+    padding-right: 60px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+#sub1, #sub2, #sub3, #sub4, #sub5,  #sub6,  #sub7{
+margin: 10px;
+font-size: 20px;
+}
+
+
+#btn1{
+    background-color: green;
+    color: white;
+    font-size: 25px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+#btn2{
+    background-color: green;
+    color: white;
+    font-size: 25px;
+    border-radius: 5px;
+      margin-left: 20px;
+          margin-top: 10px;
+}
+
+#btn3{
+    background-color: green;
+    color: white;
+    font-size: 25px;
+    border-radius: 5px;
+      margin-left: 20px;
+          margin-top: 10px;
+}
+
+#value :hover{
+    background-color: rgb(28, 12, 246);
+    font-weight: bold;
+    color: rgb(236, 243, 236);
+    border-radius: 5px;
+}
+
+#header :hover{
+    cursor: pointer;
+    
+   
+}
+#sub1,#sub2,#sub3,#sub4,#sub5,#sub6{
+  padding: 10px;
+  }
+
+
+
+ 
+
